@@ -1,0 +1,9 @@
+[
+  {
+    "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+    "source_url": "https://example.invalid/synthetic-hospital-dataset",
+    "source_type": "other",
+    "last_verified_at": null,
+    "notes": "Fictional fixtures only; not independently verified."
+  }
+]

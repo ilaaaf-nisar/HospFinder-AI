@@ -1,0 +1,124 @@
+﻿{
+  "retrieved_on": "2026-11-27",
+  "status": "staged_observations",
+  "hospital_coordinate_imports": 0,
+  "facilities": [
+    {
+      "hospital_name": "Sheikh Khalifa Medical City",
+      "observed_coordinates": [
+        24.47028,
+        54.36528
+      ],
+      "coordinate_order": "latitude, longitude",
+      "coordinate_source_url": "https://en.wikipedia.org/wiki/Sheikh_Khalifa_Medical_City",
+      "official_source_url": "https://skmc.seha.ae/contact-us/",
+      "review": "Campus reference only; facility-level coordinates from the official map link were unavailable.",
+      "accepted_hospital_coordinates": null,
+      "facility_identity_verification": "pending",
+      "speciality_verification": "unchanged",
+      "insurance_verification": "unchanged"
+    },
+    {
+      "hospital_name": "Tawam Hospital",
+      "observed_coordinates": [
+        24.19566,
+        55.64872
+      ],
+      "coordinate_order": "latitude, longitude",
+      "coordinate_source_url": "https://mapcarta.com/W282551279",
+      "official_source_url": "https://tawam.seha.ae/faqs/",
+      "review": "Campus site reference. OSM names SEHA and Al Maqam, corroborated by the official hospital site. Included as a public navigation reference only.",
+      "accepted_hospital_coordinates": null,
+      "facility_identity_verification": "pending",
+      "speciality_verification": "unchanged",
+      "insurance_verification": "unchanged"
+    },
+    {
+      "hospital_name": "Madinat Zayed Hospital",
+      "observed_coordinates": [
+        23.66013,
+        53.70192
+      ],
+      "coordinate_order": "latitude, longitude",
+      "coordinate_source_url": "https://www.worldhospitaldirectory.com/madinat-zayed-hospital/info/7249",
+      "official_source_url": "https://www.seha.ae/public/hospital-detail/45",
+      "review": "Directory point without a corroborated facility-level official address.",
+      "accepted_hospital_coordinates": null,
+      "facility_identity_verification": "pending",
+      "speciality_verification": "unchanged",
+      "insurance_verification": "unchanged"
+    },
+    {
+      "hospital_name": "Ghayathi Hospital",
+      "observed_coordinates": [
+        23.89934,
+        52.80185
+      ],
+      "coordinate_order": "latitude, longitude",
+      "coordinate_source_url": "https://mapcarta.com/N5197396422",
+      "official_source_url": "https://www.seha.ae/public/hospital-detail/45",
+      "review": "OSM hospital node on Ghayathi-Al Ruwais Road; facility-specific official coordinate evidence pending.",
+      "accepted_hospital_coordinates": null,
+      "facility_identity_verification": "pending",
+      "speciality_verification": "unchanged",
+      "insurance_verification": "unchanged"
+    },
+    {
+      "hospital_name": "Al Sila Hospital",
+      "observed_coordinates": [
+        24.04366,
+        51.75859
+      ],
+      "coordinate_order": "latitude, longitude",
+      "coordinate_source_url": "https://mapcarta.com/W391953154",
+      "official_source_url": "https://www.seha.ae/public/hospital-detail/45",
+      "review": "Mapped hospital site in Bayah Al Sila; official address-to-site match pending.",
+      "accepted_hospital_coordinates": null,
+      "facility_identity_verification": "pending",
+      "speciality_verification": "unchanged",
+      "insurance_verification": "unchanged"
+    },
+    {
+      "hospital_name": "Delma Hospital",
+      "observed_coordinates": null,
+      "coordinate_order": "latitude, longitude",
+      "coordinate_source_url": "https://airportguide.com/airport/info/AG4502",
+      "official_source_url": "https://skc.seha.ae/facility/seha-kidney-care-delma/",
+      "review": "Official dialysis listing identifies the address. Separate heliport point excluded.",
+      "accepted_hospital_coordinates": null,
+      "facility_identity_verification": "pending",
+      "speciality_verification": "unchanged",
+      "insurance_verification": "unchanged"
+    },
+    {
+      "hospital_name": "Liwa Hospital",
+      "observed_coordinates": [
+        23.14711,
+        53.80748
+      ],
+      "coordinate_order": "latitude, longitude",
+      "coordinate_source_url": "https://mapcarta.com/N4838741421",
+      "official_source_url": "https://www.seha.ae/public/hospital-detail/45",
+      "review": "A nearby OSM site geometry also exists (way 310166089); entrance and licensed facility match pending.",
+      "accepted_hospital_coordinates": null,
+      "facility_identity_verification": "pending",
+      "speciality_verification": "unchanged",
+      "insurance_verification": "unchanged"
+    },
+    {
+      "hospital_name": "Al Marfa Hospital",
+      "observed_coordinates": [
+        24.08554,
+        53.49818
+      ],
+      "coordinate_order": "latitude, longitude",
+      "coordinate_source_url": "https://mapcarta.com/W447734835",
+      "official_source_url": "https://www.seha.ae/public/hospital-detail/45",
+      "review": "Similar neighbouring hospital labels; current licensed campus and entrance unresolved.",
+      "accepted_hospital_coordinates": null,
+      "facility_identity_verification": "pending",
+      "speciality_verification": "unchanged",
+      "insurance_verification": "unchanged"
+    }
+  ]
+}

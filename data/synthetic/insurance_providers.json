@@ -1,0 +1,192 @@
+[
+  {
+    "provider_name": "Crescent Horizon Insurance",
+    "provider_name_ar": null,
+    "aliases": [
+      "Crescent Horizon"
+    ],
+    "description": "Fictional UAE-style medical insurer for development only. Contact number is intentionally non-dialable.",
+    "website": "https://crescent-horizon-insurance.example.com",
+    "customer_service_number": "+971 0 000 0001",
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Falcon Pearl Assurance",
+    "provider_name_ar": null,
+    "aliases": [
+      "Falcon Pearl"
+    ],
+    "description": "Fictional UAE-style medical insurer for development only. Contact number is intentionally non-dialable.",
+    "website": "https://falcon-pearl-assurance.example.com",
+    "customer_service_number": "+971 0 000 0002",
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Oasis Shield Insurance",
+    "provider_name_ar": null,
+    "aliases": [
+      "Oasis Shield"
+    ],
+    "description": "Fictional UAE-style medical insurer for development only. Contact number is intentionally non-dialable.",
+    "website": "https://oasis-shield-insurance.example.com",
+    "customer_service_number": "+971 0 000 0003",
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Union Crescent Takaful",
+    "provider_name_ar": null,
+    "aliases": [
+      "Union Crescent"
+    ],
+    "description": "Fictional UAE-style medical insurer for development only. Contact number is intentionally non-dialable.",
+    "website": "https://union-crescent-takaful.example.com",
+    "customer_service_number": "+971 0 000 0004",
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Palm Horizon Insurance",
+    "provider_name_ar": null,
+    "aliases": [
+      "Palm Horizon"
+    ],
+    "description": "Fictional UAE-style medical insurer for development only. Contact number is intentionally non-dialable.",
+    "website": "https://palm-horizon-insurance.example.com",
+    "customer_service_number": "+971 0 000 0005",
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Emirates Garden Assurance",
+    "provider_name_ar": null,
+    "aliases": [
+      "Emirates Garden"
+    ],
+    "description": "Fictional UAE-style medical insurer for development only. Contact number is intentionally non-dialable.",
+    "website": "https://emirates-garden-assurance.example.com",
+    "customer_service_number": "+971 0 000 0006",
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Al Manara Shield Takaful",
+    "provider_name_ar": null,
+    "aliases": [
+      "Al Manara Shield"
+    ],
+    "description": "Fictional UAE-style medical insurer for development only. Contact number is intentionally non-dialable.",
+    "website": "https://al-manara-shield-takaful.example.com",
+    "customer_service_number": "+971 0 000 0007",
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Desert Pearl Insurance",
+    "provider_name_ar": null,
+    "aliases": [
+      "Desert Pearl"
+    ],
+    "description": "Fictional UAE-style medical insurer for development only. Contact number is intentionally non-dialable.",
+    "website": "https://desert-pearl-insurance.example.com",
+    "customer_service_number": "+971 0 000 0008",
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Gulf Oasis Assurance",
+    "provider_name_ar": null,
+    "aliases": [
+      "Gulf Oasis"
+    ],
+    "description": "Fictional UAE-style medical insurer for development only. Contact number is intentionally non-dialable.",
+    "website": "https://gulf-oasis-assurance.example.com",
+    "customer_service_number": "+971 0 000 0009",
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Al Safwa Crescent Insurance",
+    "provider_name_ar": null,
+    "aliases": [
+      "Al Safwa Crescent"
+    ],
+    "description": "Fictional UAE-style medical insurer for development only. Contact number is intentionally non-dialable.",
+    "website": "https://al-safwa-crescent-insurance.example.com",
+    "customer_service_number": "+971 0 000 0010",
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  }
+]

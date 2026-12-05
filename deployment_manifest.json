@@ -1,0 +1,946 @@
+{
+  "target": "C:\\Users\\ilaf0\\Documents\\AI_HOSPITAL_DEPLOYMENT",
+  "source": "C:\\Users\\ilaf0\\Documents\\AI_HOSPITAL_PROJECT",
+  "source_files": 86446,
+  "source_logical_bytes": 16816433063,
+  "source_skipped_paths": [
+    "data/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-f074bbde832144acae4b4c605c8dd57a",
+    "artifacts/pytest-runtime-ed1933fb4f0b4ef8b0a80b2843a0e373",
+    "artifacts/pytest-runtime-c523cbc6f3e44054af9e559784014bb6",
+    "artifacts/pytest-runtime-bf66ff80161948dd80646cbf9519f850",
+    "artifacts/pytest-runtime-be4328b2d9a5497a94b81b94b8ddcf7a",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_verified_hospital_is_reje0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_unexpected_record_structu0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_rejects_invalid_dataset_h3/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_rejects_invalid_dataset_h2/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_rejects_invalid_dataset_h1/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_rejects_invalid_dataset_h0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_nested_synthetic_verifica0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_missing_nested_speciality0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_missing_hospital_referenc2/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_missing_hospital_referenc1/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_missing_hospital_referenc0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_missing_file0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_mismatched_speciality_fie0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_manifest_detects_schema_v0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_manifest_cannot_approve_r0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_invalid_speciality0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_invalid_provider_referenc1/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_invalid_provider_referenc0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_invalid_plan_network_refe2/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_invalid_plan_network_refe1/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_invalid_plan_network_refe0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_invalid_nested_speciality0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_invalid_files____x___NaN_0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_invalid_files____x___1___0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_invalid_files____1/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_invalid_files____0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_invalid_files___0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_invalid_files__xff_0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_invalid_files__broken_0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_invalid_effective_dates0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_invalid_coverage_flags_ch2/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_invalid_coverage_flags_ch1/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_invalid_coverage_flags_ch0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_inconsistent_geography_ch3/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_inconsistent_geography_ch2/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_inconsistent_geography_ch1/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_inconsistent_geography_ch0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_duplicate_records_insuran1/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_duplicate_records_insuran0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_duplicate_records_hospita3/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_duplicate_records_hospita2/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_duplicate_records_hospita1/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_duplicate_records_hospita0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_current_dataset0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_cli_report_and_exit_code_1/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_cli_report_and_exit_code_0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-aaeee12d-39c4-4d3b-be37-cf5eabc39c66/fixtures/test_ambiguous_hospital_refere0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-a6b9876af7a143e6abed7af208a1dfbe",
+    "artifacts/pytest-runtime-a60fcf492bcf48fa971bf02fae01ed3d",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_verified_hospital_is_reje0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_unexpected_record_structu0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_rejects_invalid_dataset_h3/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_rejects_invalid_dataset_h2/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_rejects_invalid_dataset_h1/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_rejects_invalid_dataset_h0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_nested_synthetic_verifica0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_missing_nested_speciality0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_missing_hospital_referenc2/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_missing_hospital_referenc1/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_missing_hospital_referenc0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_missing_file0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_mismatched_speciality_fie0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_manifest_detects_schema_v0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_manifest_cannot_approve_r0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_invalid_speciality0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_invalid_provider_referenc1/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_invalid_provider_referenc0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_invalid_plan_network_refe2/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_invalid_plan_network_refe1/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_invalid_plan_network_refe0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_invalid_nested_speciality0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_invalid_files____x___NaN_0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_invalid_files____x___1___0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_invalid_files____1/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_invalid_files____0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_invalid_files___0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_invalid_files__xff_0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_invalid_files__broken_0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_invalid_effective_dates0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_invalid_coverage_flags_ch2/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_invalid_coverage_flags_ch1/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_invalid_coverage_flags_ch0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_inconsistent_geography_ch3/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_inconsistent_geography_ch2/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_inconsistent_geography_ch1/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_inconsistent_geography_ch0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_duplicate_records_insuran1/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_duplicate_records_insuran0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_duplicate_records_hospita3/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_duplicate_records_hospita2/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_duplicate_records_hospita1/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_duplicate_records_hospita0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_current_dataset0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_cli_report_and_exit_code_1/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_cli_report_and_exit_code_0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-7948425d-9750-4556-a711-3e34952f7bf9/fixtures/test_ambiguous_hospital_refere0/synthetic/claims_v2_independent_confirmation",
+    "artifacts/pytest-runtime-684cad290a69424da3d39b76125f38d4",
+    "artifacts/pytest-runtime-644544ab66564cb8ad205b5232d721af",
+    "artifacts/pytest-phase7-repository-fe0268fb-6d29-44e6-b1ab-58610eec8d86",
+    "artifacts/pytest-phase7-repository-7952a5d7-2a76-4448-948f-5eb1564b040c",
+    "artifacts/pytest-phase7-repository-6cc2f314-6096-4a74-bb9d-f12f2b3678c9",
+    "artifacts/pytest-phase7-repo-79cc5066-c82d-491c-91ce-b71ec2cbd118",
+    "artifacts/pytest-phase7-repo-6026cc67-d5fc-4d1b-bd2d-c9e6dbfb34f6",
+    "artifacts/pytest-phase7-repo-1b083d27-cf2d-4cd3-925a-3e79f1cca04a",
+    "artifacts/pytest-phase7-final-8628b99f-55d9-4ef4-973e-e2ed08bf3c76",
+    "artifacts/pytest-phase7-final-0e33af50-aa71-4f4d-9aad-816de9e02b7f",
+    "artifacts/pytest-phase7-f47fa90b-0511-4f60-a688-d029b0fe1511",
+    "artifacts/pytest-phase7-dialogue-b64fa116-24a8-4848-9786-fe83774b0097",
+    "artifacts/pytest-phase7-dialogue-435b0321-8f43-46df-817b-267477638f53",
+    "artifacts/pytest-phase7-dialogue-21e5d175-7996-4261-9d72-5c4a68bac525",
+    "artifacts/pytest-espeak-full-e646c779-3b8d-4818-b04f-f448dded202f"
+  ],
+  "retained_from_source": 115,
+  "excluded_source_files": 86331,
+  "deployed_files_before_self_reporting_manifest": 123,
+  "deployed_logical_bytes_before_self_reporting_manifest": 2442270,
+  "protected_original_sha256": {
+    "app/streamlit_app.py": "99af4429a6764801219112f7636522b2c3f751686b2bd3155e580ba82dc372f2",
+    "README.md": "d0f9dca71a90b9e804a513c127dd3e6d3973fac23090457a4d8495d45ec4575e",
+    "README_SUBMISSION.md": "dd2c6c41b6e813384a43683ada0060cb9f501c8684a50ba1903e9ddebe193186",
+    "submission_packages/AI_HOSPITAL_PROJECT_FINAL.zip": "81b56ef912a0d9fe99f3fc56163f6956160e284362114d329a9fc12fe0c59634",
+    "submission_packages/V2_STEP250_FROZEN_ADAPTER.zip": "d0b08073e730eddff5a3c9b35aac7ce53d5b41844aab460e4955bb92a39342d3",
+    "logs/mvp_synthetic_claims/synthetic_claims_mvp.db": "4d1cc78fd8e0fe8e02220f39f858a5ab3e52ff56298a9565d226cda3f15e3c4a"
+  },
+  "frozen_submission_tabs": 6,
+  "current_source_tabs": 3,
+  "files": {
+    ".dockerignore": {
+      "bytes": 261,
+      "sha256": "e0def914b094d9d0a9ff2c750bef5530d2322b2f279a0c66bdb22a1e2ce91751",
+      "purpose": "deployment configuration, dependencies or documentation"
+    },
+    ".env.example": {
+      "bytes": 621,
+      "sha256": "91b0e2263744c60323639ce384a8f0f25929aa863402acdd04f29411bd907e2a",
+      "purpose": "deployment configuration, dependencies or documentation"
+    },
+    ".gitignore": {
+      "bytes": 279,
+      "sha256": "25bbc39fd7d7d9df751413c324dd91fa5a06c3a1db5aa2e528d54211675ddf9a",
+      "purpose": "deployment configuration, dependencies or documentation"
+    },
+    ".streamlit/config.toml": {
+      "bytes": 216,
+      "sha256": "91f3d767b50029f815f16b9301c6a2b8c531c78be91b91910cf7c96fd6b54760",
+      "purpose": "deployment configuration, dependencies or documentation"
+    },
+    "DEPLOYMENT_READINESS.md": {
+      "bytes": 4374,
+      "sha256": "62c6bea648d9cf8b3ad8cb36b8b6905ccfffd016b27eba6ceb08a6eabd333748",
+      "purpose": "deployment configuration, dependencies or documentation"
+    },
+    "HospFinder_AI_Project_Report.docx": {
+      "bytes": 5857,
+      "sha256": "14d11f22b4b0f8a228c906ea730881d7f94392d2ba211cb3ec82a91c80d0445e",
+      "purpose": "submission documentation"
+    },
+    "README.md": {
+      "bytes": 6414,
+      "sha256": "ed32f6c80dce9d86a6183c823013dc5bfe0aa75ea5016ea6cb437ae5306b9dfc",
+      "purpose": "deployment configuration, dependencies or documentation"
+    },
+    "README_SUBMISSION.md": {
+      "bytes": 92965,
+      "sha256": "c20dd4255116802f0a2518e823c846e7f936b6911f4d1361ca9012d639ace2d9",
+      "purpose": "submission documentation"
+    },
+    "app/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "purpose": "app/services/claim_intelligence/extraction_worker.py"
+    },
+    "app/core/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "purpose": "scripts/run_migrations.py"
+    },
+    "app/core/claims_config.py": {
+      "bytes": 1406,
+      "sha256": "20b91873111ae66cd72085ffa92e4bd91dcb1844072b0bc8fe2793767e3595ce",
+      "purpose": "app/database/claims.py"
+    },
+    "app/core/config.py": {
+      "bytes": 2552,
+      "sha256": "a039e18be7c7b2831babdd013b8caae6f3c8941414215d06cd774f3de2a30750",
+      "purpose": "scripts/run_migrations.py"
+    },
+    "app/database/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "purpose": "scripts/run_migrations.py"
+    },
+    "app/database/claims.py": {
+      "bytes": 4151,
+      "sha256": "5c10e1f4467fcaaea4b83573aaa4cc588903a3410f03cbb6e98fdfa8e1fe4a47",
+      "purpose": "app/services/claim_intelligence/extraction_source.py"
+    },
+    "app/database/connection.py": {
+      "bytes": 2876,
+      "sha256": "8e0b0b11ae57a2302f84bbb6b2616a4e9d169517f8c15e2d1e71b1804f594c78",
+      "purpose": "app/services/hospital_finder/recommendations.py"
+    },
+    "app/database/targets.py": {
+      "bytes": 1342,
+      "sha256": "9a0045025a71c20f772c46a0a462a46cdf24e9326c4f613ee065dacabbd6fd35",
+      "purpose": "scripts/run_migrations.py"
+    },
+    "app/database/test_target.py": {
+      "bytes": 1882,
+      "sha256": "2a90848ec1ddbfb089ec709bac2b5eefdb4a6fd5349cf76ac9eb9f318f245680",
+      "purpose": "scripts/run_migrations.py"
+    },
+    "app/models/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "purpose": "app/services/claim_intelligence/extraction_source.py"
+    },
+    "app/models/claims.py": {
+      "bytes": 13936,
+      "sha256": "e981cbd1733e00881635545393e5bf502bd4f89a2cadf64265acc4a4146dd1fb",
+      "purpose": "app/services/claim_intelligence/extraction_source.py"
+    },
+    "app/schemas/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "purpose": "app/services/claim_intelligence/extraction_worker.py"
+    },
+    "app/schemas/claims.py": {
+      "bytes": 2229,
+      "sha256": "0204eea5c993c17fe707a5b0fd650d679f842fa822622cb3ff2671ea80277bc6",
+      "purpose": "app/services/claim_intelligence/extraction_source.py"
+    },
+    "app/schemas/common.py": {
+      "bytes": 3002,
+      "sha256": "65ac4f42710c6c9dfbfbb1eb76eecac0bb75a0f565202abd67f8791e4fdafa2e",
+      "purpose": "app/services/data_ingestion/validators/synthetic_dataset.py"
+    },
+    "app/schemas/data_source.py": {
+      "bytes": 1499,
+      "sha256": "ef94fbff06990a8e92531f59f8488de6f587be694fd07d8dc169f97d0678bbc3",
+      "purpose": "app/services/data_ingestion/validators/synthetic_dataset.py"
+    },
+    "app/schemas/document_classification.py": {
+      "bytes": 11693,
+      "sha256": "58a4f5332a094f2189befb701bad01802da3b47c261ba7a833b3b609ce2bc94d",
+      "purpose": "app/services/claim_intelligence/mvp_pipeline.py"
+    },
+    "app/schemas/document_extraction.py": {
+      "bytes": 9166,
+      "sha256": "1d59bb8bb1aa3ff4747b997a3d9cb6af948e37af777e8723d103074b42db22c0",
+      "purpose": "app/services/claim_intelligence/extraction_worker.py"
+    },
+    "app/schemas/geography.py": {
+      "bytes": 5037,
+      "sha256": "bb6cba9437fb50e93b2acbab6f7b4af0900a1f1c6545123aaf8eeed3271fc8a4",
+      "purpose": "app/services/data_ingestion/validators/synthetic_dataset.py"
+    },
+    "app/schemas/hospital.py": {
+      "bytes": 1222,
+      "sha256": "eb696516071f6261e522e6839900f3f72a5e1851e7bc6fc21986bf804499dbe0",
+      "purpose": "app/services/data_ingestion/validators/synthetic_dataset.py"
+    },
+    "app/schemas/hospital_search.py": {
+      "bytes": 5839,
+      "sha256": "d85c512ea749a694aa66f69176008c64765a31c4c07c4ef5fe45a3bc1252b16e",
+      "purpose": "app/services/hospital_finder/recommendations.py"
+    },
+    "app/schemas/insurance.py": {
+      "bytes": 3564,
+      "sha256": "ef4bb065522b65bf2a215ceda26f844804bd3b45555eb27b80df9613b585a91a",
+      "purpose": "app/services/data_ingestion/validators/synthetic_dataset.py"
+    },
+    "app/schemas/location.py": {
+      "bytes": 1052,
+      "sha256": "55d90e5834d2f7f36b1c33c71415b63efc4d71e9e9b9e829caed10a05cd3b11c",
+      "purpose": "app/schemas/hospital.py"
+    },
+    "app/schemas/speciality.py": {
+      "bytes": 926,
+      "sha256": "8679b404e68a78033317a10d14524ee9b5813c1f2f97dce3c1363fe059bdeb23",
+      "purpose": "app/services/data_ingestion/validators/synthetic_dataset.py"
+    },
+    "app/schemas/structured_claims.py": {
+      "bytes": 33876,
+      "sha256": "3545ef06cba5c31e8474215e38b5a209aa271093beb4234581a7fdd60fa12b84",
+      "purpose": "app/services/claim_intelligence/mvp_pipeline.py"
+    },
+    "app/services/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "purpose": "app/services/claim_intelligence/extraction_worker.py"
+    },
+    "app/services/claim_intelligence/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "purpose": "app/services/claim_intelligence/extraction_worker.py"
+    },
+    "app/services/claim_intelligence/claim_type_classifier.py": {
+      "bytes": 17030,
+      "sha256": "45d6f59344e4b16e63bc16113490b6e8e63e98e54fc2c7b975fff32d979e5abd",
+      "purpose": "app/services/claim_intelligence/mvp_pipeline.py"
+    },
+    "app/services/claim_intelligence/classification.py": {
+      "bytes": 43819,
+      "sha256": "d49e04f9cba1d18ca90bff0099d101138b8807962c24bf76057e24199f52811f",
+      "purpose": "app/services/claim_intelligence/mvp_pipeline.py"
+    },
+    "app/services/claim_intelligence/classification_rules.py": {
+      "bytes": 29740,
+      "sha256": "5bd493f121a98587ba0a50b18118b7c3ff4312e50b8eee817391ba02c0f97b47",
+      "purpose": "app/services/claim_intelligence/classification.py"
+    },
+    "app/services/claim_intelligence/compact_evidence.py": {
+      "bytes": 12030,
+      "sha256": "b3e4cb7c78e26de6b8b953c4abd5ffc199e85d4ac0afa71c14c4e361ffc2f397",
+      "purpose": "app/services/claim_intelligence/mvp_pipeline.py"
+    },
+    "app/services/claim_intelligence/dataset_audit/__init__.py": {
+      "bytes": 328,
+      "sha256": "255ef4279f84bbefec3d00faafb3c681be92b6e85b05eccf7aa52a1086560944",
+      "purpose": "app/services/claim_intelligence/mvp_pipeline.py"
+    },
+    "app/services/claim_intelligence/dataset_audit/integrity_and_validation.py": {
+      "bytes": 81660,
+      "sha256": "4e9afaf559b23ae2f4856bc9d85b758b77782773dea09b86f357f1c97c011a26",
+      "purpose": "app/services/claim_intelligence/mvp_pipeline.py"
+    },
+    "app/services/claim_intelligence/deployment_inference.py": {
+      "bytes": 10889,
+      "sha256": "d5211b09a60b66982a53ef8273d70aeefb7ea8b083f85c95138bf50ecee7d214",
+      "purpose": "app/services/claim_intelligence/mvp_pipeline.py"
+    },
+    "app/services/claim_intelligence/document_text.py": {
+      "bytes": 28850,
+      "sha256": "a056a7d31df85184c468c42f641f88287e7e912535c1486f61ce793aa00d9b12",
+      "purpose": "app/services/claim_intelligence/extraction_worker.py"
+    },
+    "app/services/claim_intelligence/extraction_process.py": {
+      "bytes": 3479,
+      "sha256": "e58f53a27ec85e3ded04da11ef24f5c358d6528a2b00118564e387c93b31fefe",
+      "purpose": "app/services/claim_intelligence/ocr.py"
+    },
+    "app/services/claim_intelligence/extraction_source.py": {
+      "bytes": 3248,
+      "sha256": "22fd0838695561f77a0494c33e94b6081bc8239a9463a7b9a01b8e88c58377e3",
+      "purpose": "app/services/claim_intelligence/classification.py"
+    },
+    "app/services/claim_intelligence/extraction_worker.py": {
+      "bytes": 1326,
+      "sha256": "bd26614c830f5903da7b0e9bcf38faed105f188182816041e757badd9871e871",
+      "purpose": "runtime or provisioning entry point"
+    },
+    "app/services/claim_intelligence/financial_evidence_phase9_4g.py": {
+      "bytes": 15599,
+      "sha256": "d5b0a7010b8ee90718e540596d09aa1136e0ca512d54264aaf20c08686611d81",
+      "purpose": "app/services/claim_intelligence/hybrid_financial_phase9_4r.py"
+    },
+    "app/services/claim_intelligence/hybrid_financial_phase9_4r.py": {
+      "bytes": 98500,
+      "sha256": "4e81f1536860269c360e090c823a6fea0e7a14f8c53d8a7494619c307fabe288",
+      "purpose": "app/services/claim_intelligence/mvp_pipeline.py"
+    },
+    "app/services/claim_intelligence/hybrid_phase9_4f.py": {
+      "bytes": 11773,
+      "sha256": "6d046eca386c2246386a2122a3df9b39003d6395f364ecfc9a08fc07b963aa9a",
+      "purpose": "app/services/claim_intelligence/hybrid_financial_phase9_4r.py"
+    },
+    "app/services/claim_intelligence/image_preprocess.py": {
+      "bytes": 7937,
+      "sha256": "68712713569ade04dfa1b5944c13369ec792f617d14554bb7fade730eca801f4",
+      "purpose": "app/services/claim_intelligence/extraction_worker.py"
+    },
+    "app/services/claim_intelligence/inspect_file.py": {
+      "bytes": 2785,
+      "sha256": "d992b3141ae6b33ef0f115b915b13c340d2c379fbecda2ff10a3ef76662b0698",
+      "purpose": "app/services/claim_intelligence/native_document.py"
+    },
+    "app/services/claim_intelligence/llm_prompts.py": {
+      "bytes": 19597,
+      "sha256": "e761df4a8c6e2ed288ac4fa1adfce0b128d14f0915205ab2209a6666e0dbc910",
+      "purpose": "app/services/claim_intelligence/mvp_pipeline.py"
+    },
+    "app/services/claim_intelligence/local_v2_step250_worker.py": {
+      "bytes": 8754,
+      "sha256": "7f6c0d962b65a69fdcb366f543ab13fbde1f965a2fd82f03d8da40267c2a17ed",
+      "purpose": "app/services/claim_intelligence/mvp_pipeline.py"
+    },
+    "app/services/claim_intelligence/mvp_claims_db.py": {
+      "bytes": 38358,
+      "sha256": "be9026a2cc12f1da2e4d3377d980f2927b40bdf63f18cde71389ca265aebeca4",
+      "purpose": "app/streamlit_app.py"
+    },
+    "app/services/claim_intelligence/mvp_pipeline.py": {
+      "bytes": 23888,
+      "sha256": "cf79688720e32855cb3e1433c0967a625261ada160180eb9711a19e31f57a648",
+      "purpose": "app/streamlit_app.py"
+    },
+    "app/services/claim_intelligence/native_document.py": {
+      "bytes": 7639,
+      "sha256": "4c9448ec45f20487d2d66066019eaee2022071a23e031bdffad9eb05c21a2bc5",
+      "purpose": "app/services/claim_intelligence/document_text.py"
+    },
+    "app/services/claim_intelligence/ocr.py": {
+      "bytes": 16091,
+      "sha256": "d4e94ad11475a9875a354945f93297657d40f641479c646dd0524d92470be5a0",
+      "purpose": "app/services/claim_intelligence/extraction_worker.py"
+    },
+    "app/services/claim_intelligence/ocr_agreement.py": {
+      "bytes": 18829,
+      "sha256": "cf5014e3b5b69084523bf4f79753f0d69057615f9e4cce991e66091e1174d1bf",
+      "purpose": "app/services/claim_intelligence/document_text.py"
+    },
+    "app/services/claim_intelligence/phase9_4d/__init__.py": {
+      "bytes": 56,
+      "sha256": "fb6f766cc81e6e666c0fd0e895673ba38c29967ee73a9b34c1d7d528b60ef386",
+      "purpose": "app/services/claim_intelligence/local_v2_step250_worker.py"
+    },
+    "app/services/claim_intelligence/phase9_4d/config.py": {
+      "bytes": 194,
+      "sha256": "4d0b9d33131c258774397a6ab1d91062b1e6decce4b43219eaff019f939a19d6",
+      "purpose": "app/services/claim_intelligence/phase9_4d/safety_layer.py"
+    },
+    "app/services/claim_intelligence/phase9_4d/constrained_decoding.py": {
+      "bytes": 54723,
+      "sha256": "8b2262a7efc687a497394fc242ddf2c8f13d2c8a57189d260dd7a6fa58cf2836",
+      "purpose": "app/services/claim_intelligence/local_v2_step250_worker.py"
+    },
+    "app/services/claim_intelligence/phase9_4d/safety_layer.py": {
+      "bytes": 51574,
+      "sha256": "5fb84e6152aae83f85468c02a5039353830463f7bda1102a15b04a6884660866",
+      "purpose": "app/services/claim_intelligence/hybrid_phase9_4f.py"
+    },
+    "app/services/claim_intelligence/postprocess_repair_phase9_4p.py": {
+      "bytes": 20484,
+      "sha256": "ce05a3432031058ba7fe23f47a892ca0977ccd994cba3b63ea49a78f289b264f",
+      "purpose": "app/services/claim_intelligence/mvp_pipeline.py"
+    },
+    "app/services/claim_intelligence/storage.py": {
+      "bytes": 8852,
+      "sha256": "0069b91fe43422842708c82337963fe343810bf96016e47facdf269768c771fd",
+      "purpose": "app/services/claim_intelligence/extraction_source.py"
+    },
+    "app/services/claim_intelligence/structured_schema_registry.py": {
+      "bytes": 15607,
+      "sha256": "0e1d722acc87622d40c5c842a764430ffbe92ee926b961563588e6ded5e78048",
+      "purpose": "app/services/claim_intelligence/mvp_pipeline.py"
+    },
+    "app/services/claim_intelligence/structured_validation.py": {
+      "bytes": 84923,
+      "sha256": "77139281ed0da8cd689274624a68be9779bc38066af0b64b39d8539fbe88fe76",
+      "purpose": "app/services/claim_intelligence/mvp_pipeline.py"
+    },
+    "app/services/claim_intelligence/validation.py": {
+      "bytes": 1742,
+      "sha256": "fa62db4fb160a3ecb40a3a68d701242b9bf51c6a747ec88896c0e92ff795629e",
+      "purpose": "app/services/claim_intelligence/extraction_worker.py"
+    },
+    "app/services/data_ingestion/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "purpose": "scripts/validate_synthetic_dataset.py"
+    },
+    "app/services/data_ingestion/normalizers/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "purpose": "app/services/data_ingestion/validators/synthetic_dataset.py"
+    },
+    "app/services/data_ingestion/normalizers/hospital_normalizer.py": {
+      "bytes": 1035,
+      "sha256": "5f0b211b936e7b0b54b3d9ef4c9b69b399239a78e683bf18e166c7eb62855798",
+      "purpose": "app/services/data_ingestion/validators/synthetic_dataset.py"
+    },
+    "app/services/data_ingestion/synthetic_ingestion.py": {
+      "bytes": 19353,
+      "sha256": "87b9521b0ee251f1edd8f9dba263295b5af7b8123f6f98830c014815dac3c327",
+      "purpose": "scripts/ingest_synthetic_dataset.py"
+    },
+    "app/services/data_ingestion/validators/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "purpose": "scripts/validate_synthetic_dataset.py"
+    },
+    "app/services/data_ingestion/validators/synthetic_dataset.py": {
+      "bytes": 16074,
+      "sha256": "1211f12dcaae7faa26feb85efac6deb957491817cd1dbb79d613046d3e2080cf",
+      "purpose": "scripts/validate_synthetic_dataset.py"
+    },
+    "app/services/hospital_finder/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "purpose": "app/streamlit_app.py"
+    },
+    "app/services/hospital_finder/embedding_model.py": {
+      "bytes": 8410,
+      "sha256": "82d4210f3b98486e347c8265fa0e44903dbec8e6edd3df766704a6d1e48cc949",
+      "purpose": "app/services/hospital_finder/recommendations.py"
+    },
+    "app/services/hospital_finder/geocoding.py": {
+      "bytes": 10054,
+      "sha256": "f7f9fd9bdf0aa60e8cedb0a8ab985857b1a3c3daddb6e6e63882d951d6579b24",
+      "purpose": "app/services/hospital_finder/mvp_rag_voice_service.py"
+    },
+    "app/services/hospital_finder/hospital_documents.py": {
+      "bytes": 6491,
+      "sha256": "ae58789aa091b16d41f1c48cd2f9b9581ca27224a8738ad962f05f030aba78c7",
+      "purpose": "app/services/hospital_finder/recommendations.py"
+    },
+    "app/services/hospital_finder/hospital_vectors.py": {
+      "bytes": 16648,
+      "sha256": "c1d2a77321c4ad0b3488e0924c5962f17fce69b9216355996c2af5936231d180",
+      "purpose": "app/services/hospital_finder/recommendations.py"
+    },
+    "app/services/hospital_finder/mvp_rag_voice_service.py": {
+      "bytes": 53600,
+      "sha256": "610d5b9fb3f690828db03c89ec8b5df30925d2a3a5a232f3e11d8baa14496137",
+      "purpose": "app/streamlit_app.py"
+    },
+    "app/services/hospital_finder/mvp_synthetic_directory.py": {
+      "bytes": 12052,
+      "sha256": "d9b9d66a63445e7c16c326a36a136c28d6101211fca43798aa2a4ae06fed7259",
+      "purpose": "app/streamlit_app.py"
+    },
+    "app/services/hospital_finder/query_understanding.py": {
+      "bytes": 43891,
+      "sha256": "eabbe2e0f88ff344d53a17ca07b652b1b435674721741b3bd04ff72ce8bba057",
+      "purpose": "app/services/hospital_finder/recommendations.py"
+    },
+    "app/services/hospital_finder/recommendations.py": {
+      "bytes": 15515,
+      "sha256": "40a998e75db42fb362caefeab443d2caffcbd1e71dd8e1f5b8a0478e93425da4",
+      "purpose": "app/services/hospital_finder/mvp_synthetic_directory.py"
+    },
+    "app/services/hospital_finder/search_catalogue.py": {
+      "bytes": 7862,
+      "sha256": "d1ddd4a243a0cce7cc043caeadcbc7396400d5d4ca95307ca4eaff67d75ffd8c",
+      "purpose": "app/services/hospital_finder/recommendations.py"
+    },
+    "app/services/hospital_finder/semantic_evaluation.py": {
+      "bytes": 6469,
+      "sha256": "2213272c1eed57fbfef9924047deeeb49d56c92c8cd94f7dd70565dfcdb0a0bf",
+      "purpose": "scripts/generate_hospital_embeddings.py"
+    },
+    "app/services/hospital_finder/structured_retrieval.py": {
+      "bytes": 7581,
+      "sha256": "2965f24130058c0c2e7204b7866a7995819770e5e4a56ea307e93e6b0b71527f",
+      "purpose": "app/services/hospital_finder/recommendations.py"
+    },
+    "app/services/hospital_finder/transcript_normalization.py": {
+      "bytes": 3952,
+      "sha256": "5fddeb7ee6b18d498900acc5f250886db4ed9431abda8b9605d2058020b83514",
+      "purpose": "app/services/hospital_finder/search_catalogue.py"
+    },
+    "app/services/voice/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "purpose": "app/streamlit_app.py"
+    },
+    "app/services/voice/audio.py": {
+      "bytes": 12798,
+      "sha256": "4e9f212055fb472f70481b4e3761e5776f87d1613ea4c046bf9a35bbb73881ec",
+      "purpose": "app/streamlit_app.py"
+    },
+    "app/services/voice/cuda_runtime.py": {
+      "bytes": 3588,
+      "sha256": "edc8755b17262b52f0fe2f5ce629623f35cb91f4bebf1d71a294ea5051bfb6ad",
+      "purpose": "app/services/voice/stt.py"
+    },
+    "app/services/voice/diagnostics.py": {
+      "bytes": 4046,
+      "sha256": "22814452c942bf0a7edf4b7ec476ed21e8a064dabd1ad0d95185b52def4e58c3",
+      "purpose": "app/services/voice/stt.py"
+    },
+    "app/services/voice/endpoint.py": {
+      "bytes": 1530,
+      "sha256": "8c632dbd3a59d90113a2beff837b4789db3129ae49a86b48236b9dc7308ffec7",
+      "purpose": "app/services/voice/audio.py"
+    },
+    "app/services/voice/stt.py": {
+      "bytes": 12006,
+      "sha256": "02760628bf524bf35e8f74c8a83d12b507f5025e02efb4b71ca827dc3479b28f",
+      "purpose": "app/services/hospital_finder/mvp_rag_voice_service.py"
+    },
+    "app/services/voice/tts.py": {
+      "bytes": 18327,
+      "sha256": "31e49449455eeb82dc0503e04ca5400f6d362199aaacf5ef64eff687a18aa33e",
+      "purpose": "app/services/hospital_finder/mvp_rag_voice_service.py"
+    },
+    "app/streamlit_app.py": {
+      "bytes": 23087,
+      "sha256": "0d139e991e4b18e722f0897b12551aaf335abd5b50ca7c247f00a26a3bb097de",
+      "purpose": "runtime or provisioning entry point"
+    },
+    "app/utils/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "purpose": "app/services/hospital_finder/geocoding.py"
+    },
+    "app/utils/geospatial.py": {
+      "bytes": 5194,
+      "sha256": "1d19ae9d2b4b7d22f1c8a216691d621e1a613e83f8fbd29aa889eb11d04522ff",
+      "purpose": "app/services/hospital_finder/geocoding.py"
+    },
+    "data/geography/abu_dhabi_places.json": {
+      "bytes": 15615,
+      "sha256": "a63b7ea5adec39d4b74ea1b772d72f9914aa33a8dc888b9848cc1f8daa78b8d9",
+      "purpose": "schema, synthetic seed or representative smoke fixture"
+    },
+    "data/geography/hospital_coordinate_enrichment.json": {
+      "bytes": 5165,
+      "sha256": "e328d82ea8e6164a624d593166eae9a332fe156b2dab213a00d5682ef7a51850",
+      "purpose": "schema, synthetic seed or representative smoke fixture"
+    },
+    "data/synthetic/data_quality_report.json": {
+      "bytes": 2016,
+      "sha256": "7ab46ea70df67aab8dc0caafef93738369ef6c2bfcef5f7d6d3c0cc539d7d0c4",
+      "purpose": "schema, synthetic seed or representative smoke fixture"
+    },
+    "data/synthetic/data_sources.json": {
+      "bytes": 272,
+      "sha256": "290b1697b44a3ef44c7fad495ae890685f42f9c03136f06eeca9ccf5dfa0126f",
+      "purpose": "schema, synthetic seed or representative smoke fixture"
+    },
+    "data/synthetic/hospital_geography.json": {
+      "bytes": 25449,
+      "sha256": "fd871e0ac509c13c214553ba8bf661f4907d46362b6252e571398ff16ef473bc",
+      "purpose": "schema, synthetic seed or representative smoke fixture"
+    },
+    "data/synthetic/hospital_insurance.json": {
+      "bytes": 174415,
+      "sha256": "652d96ed6cd194a2002f27959fc6246d6e23a2bc2f6310717319f1ab6ba1fcf6",
+      "purpose": "schema, synthetic seed or representative smoke fixture"
+    },
+    "data/synthetic/hospital_specialities.json": {
+      "bytes": 206267,
+      "sha256": "13f28659a350901e6a791457c63ab4aa9115309c56116bfe1d46559d0774bfa6",
+      "purpose": "schema, synthetic seed or representative smoke fixture"
+    },
+    "data/synthetic/hospitals.json": {
+      "bytes": 255357,
+      "sha256": "a2ae1f13be0b19e7d0d73110e4c924a8f71130357146b0ad04027166adea5db0",
+      "purpose": "schema, synthetic seed or representative smoke fixture"
+    },
+    "data/synthetic/insurance_plans.json": {
+      "bytes": 13645,
+      "sha256": "e72c66b5b74a0a0debb0d5a03faad9cb72e8741537746d65c9baaf0f5b64bd31",
+      "purpose": "schema, synthetic seed or representative smoke fixture"
+    },
+    "data/synthetic/insurance_providers.json": {
+      "bytes": 7173,
+      "sha256": "0e9c0efa0e0d8a2df9dedcfde93f4e1bc27a45e9203d3598263747542d8979be",
+      "purpose": "schema, synthetic seed or representative smoke fixture"
+    },
+    "requirements.txt": {
+      "bytes": 382,
+      "sha256": "3c816285541b4e0f262cf0d5a054eb587a50fa8e134f8eb58b27e66473511468",
+      "purpose": "deployment configuration, dependencies or documentation"
+    },
+    "runtime_dependencies.json": {
+      "bytes": 35688,
+      "sha256": "6c610918ead3f841210f9e625051d7ed5377c2c117d9201b1648a1a6880559c3",
+      "purpose": "deployment configuration, dependencies or documentation"
+    },
+    "scripts/generate_hospital_embeddings.py": {
+      "bytes": 6088,
+      "sha256": "387e1f005ed70ecc9f3f31b52738deefc967e3d4bfc5ca4064bb4f75fef709f1",
+      "purpose": "runtime or provisioning entry point"
+    },
+    "scripts/ingest_synthetic_dataset.py": {
+      "bytes": 2287,
+      "sha256": "9f612d5663ac7a587116843b8d1a023046a7f9b4a4ce35a3e656fc2eb5b3eb55",
+      "purpose": "runtime or provisioning entry point"
+    },
+    "scripts/run_migrations.py": {
+      "bytes": 11867,
+      "sha256": "aa3ca06011d858e5899e4a5506e2095350a297a0f22e8de6bc47298f016e77d2",
+      "purpose": "runtime or provisioning entry point"
+    },
+    "scripts/validate_synthetic_dataset.py": {
+      "bytes": 2532,
+      "sha256": "051a714a81eeb6547505df1185ff8f834bf1860f91b337ef6214a74af2e51d09",
+      "purpose": "runtime or provisioning entry point"
+    },
+    "sql/migrations/001_extensions.sql": {
+      "bytes": 475,
+      "sha256": "6a0c4549d0655ca3d4f3bf52a84b48edf43836c1d8141fcb4046a644e12983a7",
+      "purpose": "schema, synthetic seed or representative smoke fixture"
+    },
+    "sql/migrations/002_master_tables.sql": {
+      "bytes": 5954,
+      "sha256": "7aad18fcb2365a43d3f84b83552cb54d7020e5316c961602ad9e50113cd2319b",
+      "purpose": "schema, synthetic seed or representative smoke fixture"
+    },
+    "sql/migrations/003_mapping_tables.sql": {
+      "bytes": 3551,
+      "sha256": "9fb8ef7d1ddec64a1508626e1a9dfc4b5d710f3a74c24602759e30b1dd217435",
+      "purpose": "schema, synthetic seed or representative smoke fixture"
+    },
+    "sql/migrations/004_vector_tables.sql": {
+      "bytes": 2243,
+      "sha256": "f04e5d3f2cc71731ce8cba7beb4a0a493d1ce45f1d795c3500d431aa3b76aae6",
+      "purpose": "schema, synthetic seed or representative smoke fixture"
+    },
+    "sql/migrations/005_claim_tables.sql": {
+      "bytes": 8336,
+      "sha256": "22b7c864b0ed84bc394d874eff7067ea58afc58d4a279dd8cb96220f5c8bcecf",
+      "purpose": "schema, synthetic seed or representative smoke fixture"
+    },
+    "sql/migrations/006_indexes.sql": {
+      "bytes": 6196,
+      "sha256": "43713d2d245aa3dd527831e906079c0f3a27f73adda4146659e7199f59a5ea20",
+      "purpose": "schema, synthetic seed or representative smoke fixture"
+    },
+    "sql/migrations/007_seed_data.sql": {
+      "bytes": 13286,
+      "sha256": "44a8f4d07de39e47fd8f780facb215d83a0bab63a82d9360f0fc5b6bb8a0295b",
+      "purpose": "schema, synthetic seed or representative smoke fixture"
+    },
+    "sql/migrations/008_geographic_places.sql": {
+      "bytes": 1136,
+      "sha256": "22095dadc1b5baa60cdb4fa2102e05ff2591dce4ca0097694d21b9ca64ee76a8",
+      "purpose": "schema, synthetic seed or representative smoke fixture"
+    },
+    "submission_assets/audio_fixtures/query_nearest_al_khalidiyah_abu_dhabi.wav": {
+      "bytes": 195792,
+      "sha256": "565003620edbe8364f3ec2f6340049991588d97e97955fb22a265f44497e3ba3",
+      "purpose": "schema, synthetic seed or representative smoke fixture"
+    },
+    "submission_assets/synthetic_documents/dental_invoice.png": {
+      "bytes": 58124,
+      "sha256": "56750f318e73cc83f9e07b3e613fe835640e76d16667fc4f5feae3ca6b290594",
+      "purpose": "schema, synthetic seed or representative smoke fixture"
+    },
+    "submission_assets/synthetic_documents/inpatient_discharge_summary.png": {
+      "bytes": 57639,
+      "sha256": "1a4a7523c893d35291c56d2c150487067fb54082cb9ce5b4ccec315d05dd150d",
+      "purpose": "schema, synthetic seed or representative smoke fixture"
+    },
+    "submission_assets/synthetic_documents/synthetic_outpatient_claim_form.png": {
+      "bytes": 57216,
+      "sha256": "6bf4555f769ab378d9c3ac7cd2dd65ab6b293849ca25e22d2b3e471afd645777",
+      "purpose": "synthetic claim form for the submission walkthrough"
+    }
+  },
+  "required_external_models": [
+    {
+      "repo_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "mount_path": "models/qwen",
+      "files": {
+        "config.json": {
+          "bytes": 660,
+          "sha256": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670"
+        },
+        "generation_config.json": {
+          "bytes": 242,
+          "sha256": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6"
+        },
+        "model.safetensors": {
+          "bytes": 3087467144,
+          "sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee"
+        },
+        "tokenizer.json": {
+          "bytes": 7031645,
+          "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+        },
+        "tokenizer_config.json": {
+          "bytes": 7305,
+          "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"
+        },
+        "merges.txt": {
+          "bytes": 1671839,
+          "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+        },
+        "vocab.json": {
+          "bytes": 2776833,
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        }
+      }
+    },
+    {
+      "repo_id": "Ilaaaf/ai-hospital-claims-qlora-v2-train",
+      "revision": "dba76da63bdf4a98a877a856717661346bcbc644",
+      "mount_path": "models/step250",
+      "files": {
+        "adapter_config.json": {
+          "bytes": 1095,
+          "sha256": "aed1c2ce8110b92c52ca18ee241150a0bbbe94599ecb4c8ec9fa2bbf221a9c6d"
+        },
+        "adapter_model.safetensors": {
+          "bytes": 73911112,
+          "sha256": "20d8ca770b1715a90f51236d372d346ef2bc21b441c602e8bef28e5ab770cad3"
+        }
+      }
+    },
+    {
+      "repo_id": "intfloat/multilingual-e5-base",
+      "revision": "d13f1b27baf31030b7fd040960d60d909913633f",
+      "mount_path": "models/huggingface/models--intfloat--multilingual-e5-base/snapshots/d13f1b27baf31030b7fd040960d60d909913633f",
+      "files": {
+        "config.json": {
+          "bytes": 694,
+          "sha256": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4"
+        },
+        "model.safetensors": {
+          "bytes": 1112201288,
+          "sha256": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7"
+        },
+        "sentencepiece.bpe.model": {
+          "bytes": 5069051,
+          "sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865"
+        },
+        "tokenizer.json": {
+          "bytes": 17082660,
+          "sha256": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+        },
+        "tokenizer_config.json": {
+          "bytes": 418,
+          "sha256": "efb5c0d09722e5fe59a462cd2a9976ee216d55b037597d997cd3fe833216da15"
+        },
+        "special_tokens_map.json": {
+          "bytes": 280,
+          "sha256": "06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f"
+        }
+      }
+    },
+    {
+      "repo_id": "Systran/faster-whisper-small",
+      "revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "mount_path": "models/huggingface/models--Systran--faster-whisper-small/snapshots/536b0662742c02347bc0e980a01041f333bce120",
+      "files": {
+        "config.json": {
+          "bytes": 2370,
+          "sha256": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828"
+        },
+        "model.bin": {
+          "bytes": 483546902,
+          "sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671"
+        },
+        "tokenizer.json": {
+          "bytes": 2203239,
+          "sha256": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab"
+        },
+        "vocabulary.txt": {
+          "bytes": 459861,
+          "sha256": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913"
+        }
+      }
+    }
+  ],
+  "hospital_seed_files": [
+    "data/geography/abu_dhabi_places.json",
+    "data/geography/hospital_coordinate_enrichment.json",
+    "data/synthetic/data_quality_report.json",
+    "data/synthetic/data_sources.json",
+    "data/synthetic/hospital_geography.json",
+    "data/synthetic/hospital_insurance.json",
+    "data/synthetic/hospital_specialities.json",
+    "data/synthetic/hospitals.json",
+    "data/synthetic/insurance_plans.json",
+    "data/synthetic/insurance_providers.json",
+    "sql/migrations/001_extensions.sql",
+    "sql/migrations/002_master_tables.sql",
+    "sql/migrations/003_mapping_tables.sql",
+    "sql/migrations/004_vector_tables.sql",
+    "sql/migrations/005_claim_tables.sql",
+    "sql/migrations/006_indexes.sql",
+    "sql/migrations/007_seed_data.sql",
+    "sql/migrations/008_geographic_places.sql"
+  ],
+  "windows_checks": {
+    "startup": {
+      "passed": true,
+      "detail": 200
+    },
+    "tabs": {
+      "passed": true,
+      "detail": [
+        "AI Voice Assistant",
+        "Hospital Finder",
+        "Medical Claims Intelligence"
+      ]
+    },
+    "hospital": {
+      "passed": true,
+      "detail": {
+        "database": "hospital_ai_test",
+        "vector_query": true,
+        "postgis_distance": true,
+        "filters": {
+          "speciality": "Cardiology",
+          "provider": "Crescent Horizon Insurance",
+          "city": "Abu Dhabi",
+          "area": "Al Khalidiyah",
+          "plan": "Crescent Horizon Platinum Health",
+          "network": "Crescent Horizon Platinum Network",
+          "requested_area": "Al Khalidiyah",
+          "requested_city": "Abu Dhabi",
+          "user_coordinates_supplied": true
+        },
+        "turns": 3
+      }
+    },
+    "seed": {
+      "passed": true,
+      "detail": {
+        "fixture_validation": true,
+        "original_database_provisioning_blocked": true
+      }
+    },
+    "voice": {
+      "passed": true,
+      "detail": {
+        "transcript": "Find the nearest hospital in Al-Qalidiya, Abu Dhabi.",
+        "stt_device": "cpu",
+        "tts_backend": "windows_sapi_offline"
+      }
+    },
+    "claim": {
+      "passed": true,
+      "detail": {
+        "inference_mode": "live_v2_step250_local_gpu",
+        "schema": 3,
+        "review": "validated",
+        "evidence_entries": 12,
+        "checks": 5,
+        "human_review_persisted": true,
+        "session_isolation": true
+      }
+    }
+  },
+  "linux_execution_verified": false,
+  "credential_scan_findings": [],
+  "additional_paid_compute_usd": 0
+}

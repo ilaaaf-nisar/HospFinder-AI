@@ -1,0 +1,362 @@
+[
+  {
+    "provider_name": "Crescent Horizon Insurance",
+    "plan_name": "Crescent Horizon Essential Health",
+    "network_name": "Crescent Horizon Standard Network",
+    "description": "Simulated Crescent Horizon Essential Health medical insurance product for development only.",
+    "aliases": [
+      "crescent horizon essential health"
+    ],
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Crescent Horizon Insurance",
+    "plan_name": "Crescent Horizon Platinum Health",
+    "network_name": "Crescent Horizon Platinum Network",
+    "description": "Simulated Crescent Horizon Platinum Health medical insurance product for development only.",
+    "aliases": [
+      "crescent horizon platinum health"
+    ],
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Falcon Pearl Assurance",
+    "plan_name": "Falcon Pearl Essential Health",
+    "network_name": "Falcon Pearl Standard Network",
+    "description": "Simulated Falcon Pearl Essential Health medical insurance product for development only.",
+    "aliases": [
+      "falcon pearl essential health"
+    ],
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Falcon Pearl Assurance",
+    "plan_name": "Falcon Pearl Platinum Health",
+    "network_name": "Falcon Pearl Platinum Network",
+    "description": "Simulated Falcon Pearl Platinum Health medical insurance product for development only.",
+    "aliases": [
+      "falcon pearl platinum health"
+    ],
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Oasis Shield Insurance",
+    "plan_name": "Oasis Shield Essential Health",
+    "network_name": "Oasis Shield Standard Network",
+    "description": "Simulated Oasis Shield Essential Health medical insurance product for development only.",
+    "aliases": [
+      "oasis shield essential health"
+    ],
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Oasis Shield Insurance",
+    "plan_name": "Oasis Shield Platinum Health",
+    "network_name": "Oasis Shield Platinum Network",
+    "description": "Simulated Oasis Shield Platinum Health medical insurance product for development only.",
+    "aliases": [
+      "oasis shield platinum health"
+    ],
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Union Crescent Takaful",
+    "plan_name": "Union Crescent Essential Health",
+    "network_name": "Union Crescent Standard Network",
+    "description": "Simulated Union Crescent Essential Health medical insurance product for development only.",
+    "aliases": [
+      "union crescent essential health"
+    ],
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Union Crescent Takaful",
+    "plan_name": "Union Crescent Platinum Health",
+    "network_name": "Union Crescent Platinum Network",
+    "description": "Simulated Union Crescent Platinum Health medical insurance product for development only.",
+    "aliases": [
+      "union crescent platinum health"
+    ],
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Palm Horizon Insurance",
+    "plan_name": "Palm Horizon Essential Health",
+    "network_name": "Palm Horizon Standard Network",
+    "description": "Simulated Palm Horizon Essential Health medical insurance product for development only.",
+    "aliases": [
+      "palm horizon essential health"
+    ],
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Palm Horizon Insurance",
+    "plan_name": "Palm Horizon Platinum Health",
+    "network_name": "Palm Horizon Platinum Network",
+    "description": "Simulated Palm Horizon Platinum Health medical insurance product for development only.",
+    "aliases": [
+      "palm horizon platinum health"
+    ],
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Emirates Garden Assurance",
+    "plan_name": "Emirates Garden Essential Health",
+    "network_name": "Emirates Garden Standard Network",
+    "description": "Simulated Emirates Garden Essential Health medical insurance product for development only.",
+    "aliases": [
+      "emirates garden essential health"
+    ],
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Emirates Garden Assurance",
+    "plan_name": "Emirates Garden Platinum Health",
+    "network_name": "Emirates Garden Platinum Network",
+    "description": "Simulated Emirates Garden Platinum Health medical insurance product for development only.",
+    "aliases": [
+      "emirates garden platinum health"
+    ],
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Al Manara Shield Takaful",
+    "plan_name": "Al Manara Shield Essential Health",
+    "network_name": "Al Manara Shield Standard Network",
+    "description": "Simulated Al Manara Shield Essential Health medical insurance product for development only.",
+    "aliases": [
+      "al manara shield essential health"
+    ],
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Al Manara Shield Takaful",
+    "plan_name": "Al Manara Shield Platinum Health",
+    "network_name": "Al Manara Shield Platinum Network",
+    "description": "Simulated Al Manara Shield Platinum Health medical insurance product for development only.",
+    "aliases": [
+      "al manara shield platinum health"
+    ],
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Desert Pearl Insurance",
+    "plan_name": "Desert Pearl Essential Health",
+    "network_name": "Desert Pearl Standard Network",
+    "description": "Simulated Desert Pearl Essential Health medical insurance product for development only.",
+    "aliases": [
+      "desert pearl essential health"
+    ],
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Desert Pearl Insurance",
+    "plan_name": "Desert Pearl Platinum Health",
+    "network_name": "Desert Pearl Platinum Network",
+    "description": "Simulated Desert Pearl Platinum Health medical insurance product for development only.",
+    "aliases": [
+      "desert pearl platinum health"
+    ],
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Gulf Oasis Assurance",
+    "plan_name": "Gulf Oasis Essential Health",
+    "network_name": "Gulf Oasis Standard Network",
+    "description": "Simulated Gulf Oasis Essential Health medical insurance product for development only.",
+    "aliases": [
+      "gulf oasis essential health"
+    ],
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Gulf Oasis Assurance",
+    "plan_name": "Gulf Oasis Platinum Health",
+    "network_name": "Gulf Oasis Platinum Network",
+    "description": "Simulated Gulf Oasis Platinum Health medical insurance product for development only.",
+    "aliases": [
+      "gulf oasis platinum health"
+    ],
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Al Safwa Crescent Insurance",
+    "plan_name": "Al Safwa Crescent Essential Health",
+    "network_name": "Al Safwa Crescent Standard Network",
+    "description": "Simulated Al Safwa Crescent Essential Health medical insurance product for development only.",
+    "aliases": [
+      "al safwa crescent essential health"
+    ],
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  },
+  {
+    "provider_name": "Al Safwa Crescent Insurance",
+    "plan_name": "Al Safwa Crescent Platinum Health",
+    "network_name": "Al Safwa Crescent Platinum Network",
+    "description": "Simulated Al Safwa Crescent Platinum Health medical insurance product for development only.",
+    "aliases": [
+      "al safwa crescent platinum health"
+    ],
+    "source": {
+      "source_name": "SYNTHETIC DEVELOPMENT DATA — NOT REAL",
+      "source_url": "https://example.invalid/synthetic-hospital-dataset",
+      "source_type": "other",
+      "last_verified_at": null,
+      "notes": "Fictional fixtures only; not independently verified."
+    },
+    "last_verified_at": null,
+    "is_active": true
+  }
+]

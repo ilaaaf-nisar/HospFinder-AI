@@ -1,0 +1,51 @@
+{
+  "is_synthetic": true,
+  "recommendation_eligible": false,
+  "database_ingestion_approved": false,
+  "counts": {
+    "hospitals.json": 30,
+    "hospital_geography.json": 30,
+    "hospital_specialities.json": 336,
+    "insurance_providers.json": 10,
+    "insurance_plans.json": 20,
+    "hospital_insurance.json": 180,
+    "data_sources.json": 1
+  },
+  "coverage_status_counts": {
+    "accepted": 90,
+    "conditional": 30,
+    "not_accepted": 30,
+    "unknown": 30
+  },
+  "region_counts": {
+    "Abu Dhabi": 18,
+    "Al Ain": 8,
+    "Madinat Zayed": 4
+  },
+  "checks": [
+    "unique hospital names",
+    "unique coverage keys",
+    "hospital references resolve",
+    "plan references resolve",
+    "all renamed references resolve",
+    "nested and standalone speciality mappings agree",
+    "no verified flags",
+    "30 email addresses passed email-validator syntax checks"
+  ],
+  "limitations": [
+    "Fictional names; no claim of actual hospital or insurer identity",
+    "Reserved example.com email and website domains; intentionally non-dialable phone numbers",
+    "Generated coordinates and simulated clinical and insurance information",
+    "No real licence IDs; area centroids absent",
+    "Local Pydantic schemas not available for execution; standalone speciality rows require stripping hospital_name"
+  ],
+  "sha256": {
+    "insurance_plans.json": "e72c66b5b74a0a0debb0d5a03faad9cb72e8741537746d65c9baaf0f5b64bd31",
+    "insurance_providers.json": "0e9c0efa0e0d8a2df9dedcfde93f4e1bc27a45e9203d3598263747542d8979be",
+    "hospitals.json": "a2ae1f13be0b19e7d0d73110e4c924a8f71130357146b0ad04027166adea5db0",
+    "hospital_specialities.json": "13f28659a350901e6a791457c63ab4aa9115309c56116bfe1d46559d0774bfa6",
+    "hospital_geography.json": "fd871e0ac509c13c214553ba8bf661f4907d46362b6252e571398ff16ef473bc",
+    "hospital_insurance.json": "652d96ed6cd194a2002f27959fc6246d6e23a2bc2f6310717319f1ab6ba1fcf6",
+    "data_sources.json": "290b1697b44a3ef44c7fad495ae890685f42f9c03136f06eeca9ccf5dfa0126f"
+  }
+}
